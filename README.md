@@ -3,4 +3,6 @@
 MSc Informatik student at CAU Kiel. Full-stack developer (Vue 3, TypeScript, Nuxt, Node.js, Docker, GitLab CI/CD), now building agentic AI systems in Python.
 
 ## Projects
-Listed here by skill as they ship.
+
+### Python backend
+- [jobsuche-client](https://github.com/ShahwarZia/jobsuche-client): typed async client and FastAPI service for the Bundesagentur für Arbeit job search API; 100% test coverage, weekly contract tests against the live API.
