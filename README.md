@@ -8,4 +8,4 @@ MSc Informatik student at CAU Kiel. Full-stack developer (Vue 3, TypeScript, Nux
 - [jobsuche-client](https://github.com/ShahwarZia/jobsuche-client): typed async client and FastAPI service for the Bundesagentur für Arbeit job search API; 100% test coverage, weekly contract tests against the live API.
 
 ### LLM apps (TypeScript)
-- [CourseCraft](https://github.com/ShahwarZia/CourseCraft): Nuxt app that turns PDF textbooks into practice questions with a local LLM. I measured and fixed its MCQ generation on CPU: from 0% to 100% valid on the first try, under a minute per question.
+- [CourseCraft](https://github.com/ShahwarZia/CourseCraft): Nuxt app that turns PDF textbooks into practice questions with a local LLM.
