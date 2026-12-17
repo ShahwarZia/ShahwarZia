@@ -7,5 +7,9 @@ MSc Informatik student at CAU Kiel. Full-stack developer (Vue 3, TypeScript, Nux
 ### Python backend
 - [jobsuche-client](https://github.com/ShahwarZia/jobsuche-client): typed async client and FastAPI service for the Bundesagentur für Arbeit job search API; 100% test coverage, weekly contract tests against the live API.
 
+### AI agents (Python)
+- [job-match-agent](https://github.com/ShahwarZia/job-match-agent): hand-written agent with tool calling on local LLMs; rates BA job ads against a profile, checks language levels in code, measured against labeled data.
+
 ### LLM apps (TypeScript)
 - [CourseCraft](https://github.com/ShahwarZia/CourseCraft): Nuxt app that turns PDF textbooks into practice questions with a local LLM.
+
