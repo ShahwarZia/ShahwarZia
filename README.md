@@ -10,6 +10,9 @@ MSc Informatik student at CAU Kiel. Full-stack developer (Vue 3, TypeScript, Nux
 ### AI agents (Python)
 - [job-match-agent](https://github.com/ShahwarZia/job-match-agent): hand-written agent with tool calling on local LLMs; rates BA job ads against a profile, checks language levels in code, measured against labeled data.
 
+### MCP servers (Python)
+- [job-match-mcp](https://github.com/ShahwarZia/job-match-mcp): MCP server that gives Claude the BA job search, ad reading and language check of job-match-agent; Claude judges the fit; prompt injection tested live.
+
 ### LLM apps (TypeScript)
 - [CourseCraft](https://github.com/ShahwarZia/CourseCraft): Nuxt app that turns PDF textbooks into practice questions with a local LLM.
 
